@@ -1,0 +1,35 @@
+.floating-wa {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 950;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #25d366;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 13px 20px;
+  border-radius: var(--radius-pill);
+  box-shadow: 0 12px 28px rgba(37, 211, 102, 0.36);
+  transition: transform var(--transition), box-shadow var(--transition), background-color var(--transition);
+}
+
+.floating-wa:hover {
+  background-color: #1ebe5d;
+  transform: translateY(-3px);
+  box-shadow: 0 16px 34px rgba(37, 211, 102, 0.45);
+}
+
+@media (max-width: 600px) {
+  .floating-wa {
+    right: 16px;
+    bottom: 16px;
+    padding: 13px;
+  }
+
+  .floating-wa-label {
+    display: none;
+  }
+}

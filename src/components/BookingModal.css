@@ -1,0 +1,94 @@
+.booking-modal-panel {
+  max-width: 560px;
+  padding: 32px;
+}
+
+.booking-modal-header {
+  margin-bottom: 24px;
+}
+
+.booking-modal-header h2 {
+  font-size: 1.55rem;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.booking-modal-header p {
+  font-size: 0.92rem;
+  color: var(--color-text-muted);
+}
+
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 11px 14px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--color-border);
+  background-color: var(--color-bg-secondary);
+  color: var(--color-primary);
+  font-size: 0.92rem;
+  transition: border-color var(--transition), background-color var(--transition);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  background-color: #ffffff;
+}
+
+.booking-error {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 14px;
+  border-radius: var(--radius-sm);
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.booking-submit-btn {
+  width: 100%;
+  padding-block: 14px;
+  font-size: 0.98rem;
+  margin-top: 4px;
+}
+
+@media (max-width: 520px) {
+  .booking-modal-panel {
+    padding: 22px;
+  }
+
+  .form-row-2 {
+    grid-template-columns: 1fr;
+  }
+}

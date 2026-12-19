@@ -1,0 +1,117 @@
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 52px;
+  align-items: center;
+}
+
+.about-media {
+  position: relative;
+}
+
+.about-img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg);
+}
+
+.about-highlight-card {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  background-color: rgba(16, 27, 45, 0.92);
+  backdrop-filter: blur(10px);
+  color: #ffffff;
+  padding: 14px 18px;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 290px;
+}
+
+.about-highlight-icon {
+  color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.about-highlight-card strong {
+  display: block;
+  font-size: 0.9rem;
+}
+
+.about-highlight-card small {
+  display: block;
+  font-size: 0.76rem;
+  color: rgba(255, 255, 255, 0.74);
+}
+
+.about-lead {
+  font-size: 1.04rem;
+  color: var(--color-text-muted);
+  margin-bottom: 26px;
+}
+
+.about-pillars {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-bottom: 26px;
+}
+
+.about-pillar-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.pillar-icon {
+  color: var(--color-accent-hover);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.about-pillar-item h3 {
+  font-size: 1rem;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.about-pillar-item p {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+
+.about-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.about-badge-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: var(--radius-md);
+  background-color: var(--color-bg-secondary);
+  border: 1px solid var(--color-border);
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.about-badge-item svg {
+  color: var(--color-accent-hover);
+}
+
+@media (max-width: 960px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
